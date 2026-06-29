@@ -1,0 +1,6 @@
+{
+  "name": "Taylor Hawkes Recruitment",
+  "description": "Premium dark-mode recruitment portal for senior finance, CPA, and legal placements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
